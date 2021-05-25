@@ -1,0 +1,1 @@
+The Bill Of Materials (B.O.M.) of the CoLAB V2 will be displayed here
