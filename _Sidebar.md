@@ -2,6 +2,5 @@
 [Home](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki)
 
 # References
-[Blackboard](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/Blackboard-Based-Distributed-Fleet-Manager)
-
+[Blackboard](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/Blackboard-Based-Distributed-Fleet-Manager)/n
 [CoLAB](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/CoLAB-Project)
