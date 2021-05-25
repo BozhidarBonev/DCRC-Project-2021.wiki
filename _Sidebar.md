@@ -8,3 +8,7 @@
 # Safety
 * [Fire Safety](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/Fire-Safety)
 * [Obstacle Avoidance](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/Obstacle-Avoidance)
+
+# CoLAB V2 Information
+* [CoLAB V2 Housing](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/CoLAB-V2-Housing)
+* [CoLAB V2 Power Board](https://github.com/BozhidarBonev/DCRC-Project-2021/wiki/Colab-V2-Power-Board)
