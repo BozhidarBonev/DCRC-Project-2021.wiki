@@ -1,1 +1,1 @@
-Details and reference about the Blackboard Based Distributed Fleet Manager will be displayed here
+Details about the Blackboard Based Distributed Fleet Manager will be explained and referenced here
