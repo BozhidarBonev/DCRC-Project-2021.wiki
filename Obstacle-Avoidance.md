@@ -1,0 +1,1 @@
+Details about the camera-based obstacle avoidance will be explained here 
